@@ -1,0 +1,33 @@
+{
+  "name": "api-framework",
+  "version": "1.0.0",
+  "description": "API Automation Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "build": "tsc",
+    "mock": "node mock-server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunnychahall/API-FrameWork.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sunnychahall/API-FrameWork/issues"
+  },
+  "homepage": "https://github.com/sunnychahall/API-FrameWork#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
